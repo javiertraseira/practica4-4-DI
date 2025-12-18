@@ -63,19 +63,19 @@ Crea en Figma otro prototipo de **Landing Page** con al menos los siguientes ele
 
 ## Parte 3
 
-Convierte el ejercicio anterior del Landing Page a código HTML y CSS usando las propiedades ya conocidas y ayudándote del editor de Figma o sus plugins de exportación de código. 
+Convierte el ejercicio anterior del **Landing Page** a código *HTML* y *CSS* usando las propiedades ya conocidas y ayudándote del editor de Figma o sus plugins de exportación de código. 
 
 Requisitos técnicos
 
-        • Estructura HTML semántica:
-            ○ <header>, <nav>, <main>, <section>, <footer>, etc.
-        • Uso correcto de CSS:
-            ○ Flexbox / Grid Layout.
-            ○ Tipografías web (Google Fonts u otras).
-            ○ Gradientes CSS (linear-gradient).
-        • La web deberá ser responsive:
-            ○ Al menos un breakpoint para móvil.
-            ○ Ajuste correcto del menú y los botones.
+- Estructura HTML semántica:
+    - \<header>, \<nav>, \<main>, \<section>, \<footer>, etc.
+- Uso correcto de CSS:
+    - Flexbox / Grid Layout.
+    - Tipografías web (Google Fonts u otras).
+    - Gradientes CSS (linear-gradient).
+- La web deberá ser responsive:
+    - Al menos un breakpoint para móvil.
+    - Ajuste correcto del menú y los botones.
 
 
 Navegación
