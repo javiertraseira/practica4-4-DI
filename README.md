@@ -31,6 +31,10 @@ Crea en Figma un **prototipo** de una **aplicación móvil** interactiva de tem�
     - iOS (Human Interface Guidelines)
 Guía propia bien definida (colores, tipografía, botones).
 
+**Solución**
+
+Adjuntar enlace en Figma:
+
 ## Parte 2
 
 Crea en Figma otro prototipo de **Landing Page** con al menos los siguientes elementos:
@@ -60,6 +64,11 @@ Crea en Figma otro prototipo de **Landing Page** con al menos los siguientes ele
     - Una versión de escritorio.
     - Una versión móvil [*opcional*]
 - Ajustar tamaños y distribución de elementos entre versiones.
+
+
+**Solución**
+
+Adjuntar enlace en Figma:
 
 ## Parte 3
 
