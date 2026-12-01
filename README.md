@@ -1,4 +1,4 @@
-# Práctica 4.5 Prototipos en Figma
+# Práctica 4.4 Prototipos en Figma
 
 ## Parte 1
 
