@@ -1,4 +1,4 @@
-# Práctica 4.6 Página web en Bootstrap
+# Práctica 4.4 Página web en Bootstrap
 
 El **objetivo** de esta práctica es diseñar y maquetar una página web completa utilizando Bootstrap, practicando con diversos de sus componentes, el sistema de rejilla (grid system) y utilidades (utilities), así como prácticas de diseño responsive. 
 
