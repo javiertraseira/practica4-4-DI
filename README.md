@@ -118,9 +118,7 @@ Se valorará positivamente la incorporación de otros componentes cuando aporten
 - Accordion.
 - Modales.
 
-No es necesario incorporar todos los componentes.
-
-![](media/EjercicioBootstrap2.png)
+![](media/EjercicioBootstrap_p2_xl.png)  ![](media/EjercicioBootstrap_p2_md.png)
 
 ## Entrega
 
