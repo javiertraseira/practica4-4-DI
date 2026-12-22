@@ -24,7 +24,7 @@ Mantén el aspecto visual del menú diseñado en las prácticas anteriores.
 
 ### Sección Hero
 
-Adapta a Bootstrap la sección Hero. Utiliza el diseño de Figma como referencia para implementarla.
+Adapta a Bootstrap la **Hero Section**. Utiliza el diseño de Figma como referencia para implementarla.
 
 - Mantén el título, subtítulo, recursos gráficos y botones de llamada a la acción (CTA).
 - Utiliza clases de Bootstrap para los botones, la distribución, la alineación y los espaciados.
@@ -35,8 +35,8 @@ La sección Hero deberá adaptarse al ancho de pantalla sin perder su identidad 
 ### Contenido principal y pie de página
 
 - Utiliza el sistema de rejilla de Bootstrap (`container` o `container-fluid`, `row` y `col-*`) para organizar la estructura general de la página.
-- Adapta las tarjetas de contenido de la práctica 4.2 (al menos cuatro) mediante el componente **Card** de Bootstrap y distribúyelas utilizando su rejilla.
-- Conserva el contenido complementario o barra lateral (`aside`).
+- Adapta las tarjetas de contenido de la *práctica 4.2* mediante el componente **Card** de Bootstrap y distribúyelas utilizando su rejilla.
+- Conserva o adapta el contenido complementario o barra lateral (`aside`).
 - Adapta el pie de página utilizando la rejilla y las clases de utilidad de Bootstrap. Incluye información básica y enlaces secundarios o iconos de redes sociales.
 
 ### Personalización del diseño
