@@ -120,17 +120,17 @@ Se valorará positivamente la incorporación de otros componentes cuando aporten
 - Accordion.
 - Modales.
 
-![](media/EjercicioBootstrap_p2_xl.png)  ![](media/EjercicioBootstrap_p2_md.png)
+![](media/EjercicioBootstrap_p2_xl.png) 
 
 ## Entrega
 
-Entrega el proyecto web completo con los archivos HTML, CSS y los recursos gráficos utilizados, junto con la documentación en formato Markdown y las capturas correspondientes.
+Entrega el proyecto web completo en el repositorio con los archivos HTML, CSS y los recursos gráficos utilizados, junto con documentación básica en formato Markdown de la guía de estilo usada y algunas capturas de la web.
 
 ## Valoración y testing
 
 Para la evaluación de la práctica se tendrá en cuenta:
 
-- Uso correcto y variado de **componentes Bootstrap** obligatorios y los adicionales valorables.
+- Uso correcto y variado de **componentes Bootstrap** obligatorios y adicionales valorables.
 - Aplicación adecuada del **sistema de rejilla y diseño**.
 - Coherencia estética y visual con la **temática elegida**
 - Funcionamiento adecuado del **comportamiento responsive** para los diferentes tamaños de pantalla.
