@@ -65,6 +65,8 @@ La barra lateral deberá ocultarse en pantallas inferiores a XL. No deberá cont
 
 La cabecera, la sección Hero y el pie de página pueden ocupar todo el ancho disponible. La distribución de las tres columnas se refiere a la zona de contenidos de la página.
 
+![](media/rejillas_boostrap.png) 
+
 ### Tabla de datos
 
 Incorpora una tabla de Bootstrap con al menos **10 filas de datos**, relacionados con la temática de la web. Por ejemplo, productos, precios, reservas, películas, horarios o estadísticas.
