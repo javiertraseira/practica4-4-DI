@@ -8,7 +8,7 @@ Esta práctica servirá de preparación para el segundo proyecto trimestral eval
 
 ## Parte 1 Adaptación de la interfaz anterior a Bootstrap
 
-Incorpora Bootstrap al proyecto, mediante CDN o archivos locales, siguiendo su [documentación oficial](https://getbootstrap.com/docs/5.3/getting-started/introduction/). Añade también el archivo JavaScript de Bootstrap (`bootstrap.bundle.min.js`) para utilizar sus componentes interactivos. No será necesario programar JavaScript propio en esta práctica.
+Incorpora Bootstrap al proyecto, mediante CDN o archivos locales, siguiendo su [documentación oficial](https://getbootstrap.com/docs/5.3/getting-started/introduction/). Añade también el archivo JavaScript de Bootstrap (`bootstrap.bundle.min.js`) para utilizar sus componentes interactivos posteriormente. No será necesario programar JavaScript propio en esta práctica.
 
 ### Menú de navegación
 
@@ -41,15 +41,15 @@ La sección Hero deberá adaptarse al ancho de pantalla sin perder su identidad 
 
 ### Personalización del diseño
 
-Mantén la hoja de estilos CSS propia simplificándola todo lo posible.
+Mantén la hoja de estilos CSS propia simplificándola todo lo posible y eliminando las reglas CSS redundantes o que hayan dejado de utilizarse.
 
 Utilízala para conservar la identidad visual del proyecto (colores, tipografías, bordes, fondos, etc.). Sustituye por clases de Bootstrap aquellas reglas de maquetación y espaciado que ya no resulten necesarias. 
 
+> Carga la hoja de estilos propia después de la de Bootstrap para permitir su personalización.
 
 ## Parte 2 Ampliación de la interfaz con componentes Bootstrap
 
 Sobre la página adaptada en la parte anterior, incorpora los siguientes elementos.
-
 
 ### Diseño responsive con la rejilla de Bootstrap
 
@@ -78,7 +78,7 @@ Por ahora, los datos serán estáticos. En una práctica posterior se sustituir�
 
 ### Carrusel de imágenes
 
-Incorpora un **Carousel** de Bootstrap con al menos tres imágenes relacionadas con la temática.
+Incorpora un **Carousel** de Bootstrap con varias imágenes relacionadas con la temática.
 
 - Utiliza imágenes de tamaño o proporciones coherentes.
 - Incluye controles de navegación e indicadores.
@@ -88,9 +88,9 @@ Puedes situarlo en una sección independiente o integrarlo en una zona de la web
 
 ### Formulario
 
-Añade en una de las columnas un formulario relacionado con la finalidad de tu web (contacto, registro, reserva, búsqueda avanzada, etc.).
+Añade en una de las columnas un **formulario** relacionado con la finalidad de tu web (contacto, registro, reserva, búsqueda avanzada, etc.).
 
-- Incluye al menos **seis** elementos de formulario, contando el botón de envío.
+- Incluye al menos **seis elementos** variados de formulario, contando el botón de envío.
     - Campos de texto (`input text`, `email`, `password`…)
     - Selectores (`select`)
     - Checkboxes o radio buttons
@@ -100,7 +100,7 @@ Añade en una de las columnas un formulario relacionado con la finalidad de tu w
 - Etiqueta correctamente los campos mediante `label`.
 - Utiliza la validación nativa de HTML mediante atributos como `required`, `type="email"` o `minlength`, según corresponda.
 
-Utiliza datos ficticios en las pruebas. El formulario no necesita enviar ni almacenar información real. Solo se comprobará su diseño y la validación de los datos introducidos.
+El formulario todavía no necesita enviar ni almacenar información real. Solo se comprobará su diseño y la validación de los datos introducidos.
 
 ### Sección de características o servicios
 
@@ -110,21 +110,21 @@ Cada elemento incluirá un icono, un título y una descripción breve. Utiliza l
 
 Puedes utilizar [Bootstrap Icons](https://icons.getbootstrap.com/) o los recursos gráficos obtenidos en la práctica anterior.
 
-### Componentes adicionales (valorables)
+### Componentes adicionales  
 
 Se valorará positivamente la incorporación de otros componentes cuando aporten una funcionalidad o mejora visual real:
 
-- Alerts y Badges.
-- List groups.
-- Breadcrumbs.
-- Accordion.
-- Modales.
+- Alerts y Badges
+- List groups
+- Breadcrumbs
+- Accordion
+- Modales
 
 ![](media/EjercicioBootstrap_p2_xl.png) 
 
 ## Entrega
 
-Entrega el proyecto web completo en el repositorio con los archivos HTML, CSS y los recursos gráficos utilizados, junto con documentación básica en formato Markdown de la guía de estilo usada y algunas capturas de la web.
+Entrega el proyecto web completo en el repositorio con los archivos *HTML*, *CSS* y los recursos gráficos utilizados, junto con documentación básica en formato Markdown de la guía de estilo usada y algunas capturas de la web.
 
 ## Valoración y testing
 
