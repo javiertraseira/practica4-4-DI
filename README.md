@@ -110,6 +110,8 @@ Cada elemento incluirá un icono, un título y una descripción breve. Utiliza l
 
 Puedes utilizar [Bootstrap Icons](https://icons.getbootstrap.com/) o los recursos gráficos obtenidos en la práctica anterior.
 
+![](media/EjercicioBootstrap_p2_xl.png) 
+
 ### Componentes adicionales  
 
 Se valorará positivamente la incorporación de otros componentes cuando aporten una funcionalidad o mejora visual real:
@@ -119,8 +121,6 @@ Se valorará positivamente la incorporación de otros componentes cuando aporten
 - Breadcrumbs
 - Accordion
 - Modales
-
-![](media/EjercicioBootstrap_p2_xl.png) 
 
 ## Entrega
 
